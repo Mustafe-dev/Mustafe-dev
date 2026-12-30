@@ -56,12 +56,6 @@ I am continuously working on real-world projects to improve my full-stack develo
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Mustafe-dev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Mustafe-dev\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafe-dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafe-dev\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
 
 ### 🔥 Contribution Streak
 
